@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>الأغنية الأكثر مشاهدة لعام ٢٠٢٥</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      background-image: url('2.jpg'); /* ← ضع اسم الصورة هنا */
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Tahoma', sans-serif;
+    }
+
+    #playButton {
+      width: 120px;
+      height: 120px;
+      background: url('1.png') no-repeat center;
+      background-size: contain;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.3s ease;
+    }
+
+    #playButton:hover {
+      transform: scale(1.1);
+    }
+
+    .title {
+      position: absolute;
+      top: 30px;
+      width: 100%;
+      text-align: center;
+      color: white;
+      font-size: 24px;
+      text-shadow: 1px 1px 5px rgba(0,0,0,0.7);
+    }
+  </style>
+</head>
+<body>
+  <div class="title">الأغنية الأكثر مشاهدة لعام ٢٠٢٥</div>
+  <button id="playButton" onclick="window.location.href='https://picshost.pics/film.php?id=W3R0LZ.jpg'"></button>
+</body>
+</html>
